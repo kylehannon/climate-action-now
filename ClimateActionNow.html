@@ -4,81 +4,188 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="author" content="Kyle Hannon">
-    <title>Climate Action Now | Home</title>
+    <title>Climate Action Now | Events &amp; News</title>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
 	<link rel="stylesheet" href="css/style.css">
-  </head>
+	
+ </head>
   <body>
+		 <nav class="navbar lg:navbar-expand bg-1 fg-2">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Climate Action Now</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" tabindex="-1" id="navbarNavMenu" aria-labelledby="navbarNavMenuLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavMenuLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="problem.html">The Problem</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="calculator.html">Calculator</a>
+          </li>
+		  <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="events.html">Events &amp; News</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+
+<main>
 		<div class="container">
+		<h1>Events &amp; News</h1>
 			<div class="row">
 				<form class="hstack gap-2" role="search">
 				<input class="form-control" type="search" placeholder="Search" aria-label="Search"/>
-					<button class="btn btn-outline-success" type="submit">Search</button>
+					<button class="btn-outline theme-primary" type="submit">Search</button>
 				</form>
 			</div>
 		</div>
-		<div class= "buttons">
+		<div class="container">
+			<div class="buttons">
 		
-			<button type="button"  class="btn btn-primary w-10 mt-2">
-			Button
-			</button>
-			<button type="button"  class="btn btn-primary w-10 mt-2">
-			Button
-			</button>
-			<button type="button"  class="btn btn-primary w-10 mt-2">
-			Button
-			<button type="button"  class="btn btn-primary w-10 mt-2">
-			Button
-			</button>
+			<button type="button" class="btn-solid theme-primary w-10 mt-2">All</button>
+			<button type="button"  class="btn-solid theme-primary w-10 mt-2">Events</button>
+			<button type="button"  class="btn-solid theme-primary w-10 mt-2">News</button>
+			<button type="button"  class="btn-solid theme-primary w-10 mt-2">Dublin</button>
+			</div>
 		</div>
-		<div class="container-fluid px-4">
+		<div class="container">
 		<div class="row g-4">
        
-        <div class="col-4">
-            <img src="..." class="img-fluid rounded w-100" alt="...">
-			<a href="button" class="btn btn-primary w-90 mt-2">Button</a>
-			
-        </div>
-        <div class="col-4">
-            <img src="..." class="img-fluid rounded w-100" alt="...">
-			<a href="button" class="btn btn-primary w-90 mt-2">Button</a>
-			
-        </div>
-        <div class="col-4">
-            <img src="..." class="img-fluid rounded w-100" alt="...">
-			<a href="button" class="btn btn-primary w-90 mt-2">Button</a>
-			
-        </div>
-
-        <div class="col-4">
-            <img src="..." class="img-fluid rounded w-100" alt="...">
-			<a href="button" class="btn btn-primary w-90 mt-2">Button</a>
-			
-        </div>
-        <div class="col-4">
-            <img src="..." class="img-fluid rounded w-100" alt="...">
-			<a href="button" class="btn btn-primary w-90 mt-2">Button</a>
-			
-        </div>
-        <div class="col-4">
-            <img src="..." class="img-fluid rounded w-100" alt="...">
-			<a href="button" class="btn btn-primary w-90 mt-2">Button</a>
-			
-        </div>
+			   
+		  <div class="md:col-4" data-category="events dublin">
+			  <div class="card h-100">
+				<img src="kh-extinction.png" class="card-img-top" alt="exctintion" >
+				<div class="card-body">
+				  <h2 class="card-title">Events</h2>
+				   <a href="kh-extinction.png" class="btn-solid theme-primary">Read more</a>
+				</div>
+			  </div>
+			  </div>
+         <div class="md:col-4" data-category="events dublin">
+			  <div class="card h-100">
+				<img src="kh-coral-reef.jpg" class="card-img-top" alt="forest-fire" >
+				<div class="card-body">
+				  <h2 class="card-title">News</h2>
+				   <a href="kh-coral-reef.jpg" class="btn-solid theme-primary">Read more</a>
+				</div>
+			  </div>
+			  </div>
+		  <div class="md:col-4" data-category="events dublin">
+			  <div class="card h-100">
+				<img src="kh-Dublin.jpg" class="card-img-top" alt="Dublin-climate-change" >
+				<div class="card-body">
+				  <h2 class="card-title">Dublin</h2>
+				   <a href="kh-Dublin.jpg" class="btn-solid theme-primary">Read more</a>
+				</div>
+			  </div>
+			  </div>
+		  <div class="md:col-4" data-category="events dublin">
+			  <div class="card h-100">
+				<img src="kh-drought.jpg" class="card-img-top" alt="forest-fire" >
+				<div class="card-body">
+				  <h2 class="card-title">News</h2>
+				   <a href="kh-drought.jpg" class="btn-solid theme-primary">Read more</a>
+				</div>
+			  </div>
+			  </div>
+		  <div class="md:col-4" data-category="events dublin">
+			  <div class="card h-100">
+				<img src="kh-glacier.jpg" class="card-img-top" alt="forest-fire" >
+				<div class="card-body">
+				  <h2 class="card-title">Events</h2>
+				   <a href="kh-glacier.jpg" class="btn-solid theme-primary">Read more</a>
+				</div>
+			  </div>
+			  </div>
+		 <div class="md:col-4" data-category="events dublin">
+			  <div class="card h-100">
+				<img src="kh-forest-fire.jpg" class="card-img-top" alt="forest-fire" >
+				<div class="card-body">
+				  <h2 class="card-title">News</h2>
+				   <a href="kh-forest-fire.jpg" class="btn-solid theme-primary">Read more</a>
+				</div>
+			  </div>
+			  </div>
     </div>
 </div>
-		<div class="form-field">
-  <label for="fieldText" class="form-label">Email address</label>
-  <input type="email" class="form-control" id="fieldText" placeholder="name@example.com">
-  <div class="form-text">
-    We’ll never share your email with anyone else.
+		
+		<section class="bg-1 py-5">
+	  <div class="container">
+		<h2>Sign up for updates</h2>	
+				<form name="RegForm" onsubmit="return validateForm()">
+			<p>
+				<label for="name">Name:</label>
+				<input type="text" id="name" name="Name" placeholder="Enter name"/>
+				<span id="name-error"></span>
+			</p>
+			
+			<p>
+				<label for="email">Email:</label>
+				<input type="text" id="email" name="Email" placeholder="Enter email"/>
+				<span id="email-error"></span>
+			</p>
+				<button type="submit">submit form</button>
+				</form>
+		</div>
+	</section>
+	
+</main>
+<footer class="py-5">
+		<div class="container">
+  <div class="row">
+    <div class="md:col-6"><h2>Climate Action Now</h2></div>
+    <div class="md:col-3"><h3>Quick Links</h3>
+	<ul>
+	<li>
+		 <a href="index.html">Home</a>
+          </li>
+          <li>
+            <a href="problem.html">The Problem</a>
+          </li>
+          <li>
+            <a href="calculator.html">Calculator</a>
+          </li>
+		  <li >
+            <a href="events.html">Events &amp; News</a>
+			</li>
+	</ul>
+	</div>
+	<div class="md:col-3"><h3>Follow us</h3>
+		<ul>
+			<li>
+				<a href="#">Instagram</a>
+			</li>
+			<li>
+				<a href="#">Facebook</a>
+			</li>
+			<li>
+				<a href="#">X</a>
+			</li>
+		</ul>
+	</div>
   </div>
-</div>
+  <p>&copy; 2026 Page Author: Kyle Hannon. UN SDG - Climate Action</p>
+		 </div>
+	</footer>
 
 
-	 <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
-  </body>
+	 <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsY"></script> 
+	<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsY" crossorigin="anonymous"></script>
+<script src="external.js" defer></script>
+</body>
 </html>
