@@ -1,0 +1,53 @@
+/* Colours and fonts – Tudor Puiu */
+
+:root {
+	--forest-green: #2F6B3F;
+	--leaf-green: #7FB77E;
+	--dark-green: #1F4A2B;
+	--yellow: #F7C85C;
+	--cream: #FFF6C0;
+	--text: #2B2B2B;
+	--red: #B3261E;
+}
+
+.nav-link.active {
+	font-weight: 700;
+}
+
+body {
+	font-family: "Open Sans", sans-serif;
+	color: var(--text);
+}
+
+h1,
+h2,
+h3,
+h5,
+.navbar-brand {
+	font-family: "Montserrat", sans-serif;
+}
+
+.btn-solid.theme-primary {
+	background-color: var(--forest-green);
+	border-color: var(--forest-green);
+	color: white;
+}
+
+.btn-solid.theme-primary:hover {
+	background-color: var(--dark-green);
+	border-color: var(--dark-green);
+}
+
+.btn-outline.theme-primary {
+	border-color: var(--forest-green);
+	color: var(--forest-green);
+}
+
+.btn-outline.theme-primary:hover {
+	background-color: var(--forest-green);
+	color: white;
+}
+
+a {
+	color: --forest-green;
+}
